@@ -1,4 +1,4 @@
-This repository contains the source code accompanying the IEEE Access manuscript:
+This repository contains the source code accompanying the manuscript:
 
 Crime Event Prediction and Time-Series Forecasting Using Unstructured Textual Data with Low-Resource Large Language Models
 
